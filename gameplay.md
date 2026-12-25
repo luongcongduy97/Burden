@@ -14,9 +14,9 @@
 | Bỏ | Mất trong game |
 |---|---|
 | 1 Песня | Nhạc tắt, chỉ còn gió (và có tiếng gọi trong gió) |
-| 2 Краски | Thế giới thành đen trắng, chỉ màu đỏ ở lại |
-| 3 Фонарь | Chỉ thấy vết nứt trong 1 ô thay vì khoảng 3 ô, xung quanh tối lại |
-| 4 Письмо | Mất các đoạn thư và lý do về nhà |
+| 2 Краски | Thế giới thành đen trắng, chỉ màu đỏ ở lại. Nhạc mất quãng ba, nghe trống |
+| 3 Фонарь | Chỉ thấy vết nứt trong 1 ô thay vì khoảng 3 ô, xung quanh tối lại. Nhạc mất bass và cello |
+| 4 Письмо | Mất các đoạn thư và lý do về nhà. Giai điệu quên vài nốt |
 
 ## Điều khiển
 

@@ -15,7 +15,7 @@ Bốn thứ bà mang không phải quà, mà là những gì bà còn nhớ. Lu�
 ### Vì sao chọn hướng này
 
 - **Tám đoạn thư giữ nguyên từng chữ.** Người chơi đọc lại vẫn đúng câu đó, chỉ đổi người đọc.
-- **Bằng chứng đã có sẵn trong nhạc.** Thư 4: người viết luôn quên lời hai. Giai điệu người chơi nghe từ phút đầu cũng luôn dừng trước lời hai. Người ngân nga và người viết thư là một.
+- **Bằng chứng đã có sẵn trong nhạc.** Thư 4: người viết luôn quên lời hai. Giai điệu người chơi nghe từ phút đầu cũng luôn dừng trước lời hai. Người ngân nga và người viết thư là một. Giọng ngân nga ở màn 1 đến 8 là giọng của bà, và chính giọng đó hát lời hai ở kết thúc.
 - **Tiếng Nga trung tính thành một phần của trò đánh lừa.** Tám màn không có từ nào lộ giới tính người đi. Chữ «она» đầu tiên xuất hiện ở màn 9.
 - **Tên game có lời giải.** Tục ngữ Nga: «Своя ноша не тянет», gánh của mình thì không nặng.
 
@@ -296,4 +296,5 @@ Màn hình đầu đổi một chi tiết: quanh chữ НОША hiện thêm hai
 | Vật để lại ở bờ | `found`, danh sách `GIFT` |
 | Bến xe, dấu chân, ván, thùng trà, góc hàng rào | `makeScene` |
 | Màn 9 và kết thúc | `give`, `lift`, `landLast`, `ending` |
+| Giọng ngân nga của hai người, tiếng gọi, điện báo | `FORGE` (`hum`, `call`, `morse`), chi tiết trong `music.md` |
 | Tục ngữ trên màn hình đầu | `proverb`, lưu ở `nosha_done` |
