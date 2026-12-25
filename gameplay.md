@@ -13,8 +13,8 @@
 
 | Bỏ | Mất trong game |
 |---|---|
-| 1 Песня | Nhạc tắt, chỉ còn gió |
-| 2 Краски | Thế giới thành đen trắng |
+| 1 Песня | Nhạc tắt, chỉ còn gió (và có tiếng gọi trong gió) |
+| 2 Краски | Thế giới thành đen trắng, chỉ màu đỏ ở lại |
 | 3 Фонарь | Chỉ thấy vết nứt trong 1 ô thay vì khoảng 3 ô, xung quanh tối lại |
 | 4 Письмо | Mất các đoạn thư và lý do về nhà |
 
@@ -49,9 +49,9 @@ Kết thúc tính theo số kỷ vật còn giữ khi xong màn 8: 4, 1 đến 3
 
 > **НОША** — короткая головоломка о том, что мы несём домой.
 >
-> Новогодняя ночь. На том берегу замёрзшего озера ещё горит окно. У тебя с собой песня, краски, фонарь и письмо от мамы. Чем больше несёшь, тем ты тяжелее, а лёд тонкий. Любую вещь можно отпустить. Вернуть нельзя.
+> Новогодняя ночь. На том берегу замёрзшего озера ещё горит окно. У тебя с собой песня, краски, фонарь и письмо с подписью «Мама». Чем больше несёшь, тем ты тяжелее, а лёд тонкий. Любую вещь можно отпустить. Вернуть нельзя.
 >
-> Отпустишь песню — стихнет музыка. Краски — мир станет чёрно-белым. Фонарь — темнота подойдёт ближе. Письмо — забудется, зачем идти.
+> Отпустишь песню — стихнет музыка. Краски — из всех цветов останется один. Фонарь — темнота подойдёт ближе. Письмо — забудется, зачем идти.
 >
 > 8 переходов, 10–15 минут, 3 финала. Играется в браузере, лучше в наушниках. Прогресс сохраняется. Есть английский язык.
 >
@@ -61,9 +61,9 @@ Kết thúc tính theo số kỷ vật còn giữ khi xong màn 8: 4, 1 đến 3
 
 > **НОША (Burden)** is a short puzzle game about what we carry home.
 >
-> New Year's Eve. Across a frozen lake, one window is still lit. You carry a song, your colours, a lantern and a letter from your mother. The more you carry, the heavier you are, and the ice is thin. You can let go of anything. You can't get it back.
+> New Year's Eve. Across a frozen lake, one window is still lit. You carry a song, your colours, a lantern and a letter signed “Mama”. The more you carry, the heavier you are, and the ice is thin. You can let go of anything. You can't get it back.
 >
-> Let go of the song and the music stops. The colours, and the world turns black and white. The lantern, and the dark moves closer. The letter, and you forget why you are walking.
+> Let go of the song and the music stops. The colours, and only one of them stays. The lantern, and the dark moves closer. The letter, and you forget why you are walking.
 >
 > 8 crossings, 10–15 minutes, 3 endings. Plays in the browser, best with headphones. Progress is saved. The game is in Russian and English.
 >

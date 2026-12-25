@@ -1,6 +1,6 @@
 # НОША: kịch bản cốt truyện, bản 2
 
-**File này lộ toàn bộ twist.** Đã có trong game: cảnh ngồi nghỉ cuối màn 8, màn 9, ba kết thúc. Chưa có: manh mối ở màn 1 đến 8, manh mối khi mất đồ, chi tiết sau khi phá đảo.
+**File này lộ toàn bộ twist.** Toàn bộ kịch bản này đã có trong game.
 
 ## Twist
 
@@ -58,6 +58,8 @@ Chỉ để người làm game giữ nhất quán. Không hiện ra ở đâu.
 
 **Căn nhà và đốm sáng**
 
+Đốm sáng là một người thật đi trên bờ xa. Khi bạn còn đèn lồng, người đó chỉ là cái bóng đen sau ánh đèn. Mất đèn rồi mới thấy rõ áo và chiếc khăn đỏ.
+
 | Màn | Đèn của cha trong cửa sổ | Đốm sáng trên bờ | Dây đèn mái hiên |
 |---|---|---|---|
 | 1 | Có | Chưa có. Cửa nhà mở ra rồi khép | Sáng đủ |
@@ -78,9 +80,9 @@ Chữ mới ghi dạng RU / EN. Đoạn thư từng màn giữ nguyên như `sto
 
 ### 1. Берег / The Shore
 
-**Thấy.** Biển xe buýt cũ, bảng giờ phủ tuyết. Con đường sau lưng phẳng lì, không vết bánh xe. Chỉ có một hàng dấu chân, đi **từ hồ lên bến**. Góc phong bì có con tem «Почта СССР, 5 коп.»
+**Thấy.** Biển xe buýt cũ, bảng giờ phủ tuyết. Con đường sau lưng phẳng lì, không vết bánh xe. Chỉ có một hàng dấu chân, đi **từ hồ lên bến**. Bến và dấu chân có ngay trên màn hình đầu. Góc phong bì có con tem «Почта СССР, 5 коп.»
 
-**Xảy ra.** Đi được vài bước, cửa ngôi nhà bên kia hồ hé ra một vệt sáng, có tiếng chuông nhỏ, rồi khép lại.
+**Xảy ra.** Đi được vài bước, cửa ngôi nhà bên kia hồ hé ra một vệt sáng, có bóng người đứng trong đó, có tiếng chuông nhỏ, rồi khép lại.
 
 **Chữ.** Không có, ngoài hướng dẫn điều khiển.
 
@@ -111,12 +113,12 @@ Chữ mới ghi dạng RU / EN. Đoạn thư từng màn giữ nguyên như `sto
 
 ### 4. Полынья / Open Water
 
-**Thấy.** Cửa sổ nhà tối hơn: chiếc đèn đã biến mất. Trên bờ có đốm sáng vàng đi song song với bạn. Trong khoảng nước cạnh cọc thứ hai có một chiếc găng đỏ kẹt dưới băng.
+**Thấy.** Cửa sổ nhà tối hơn: chiếc đèn đã biến mất. Trên bờ có đốm sáng vàng đi song song với bạn. Trong khoảng nước cạnh cọc thứ hai có một chiếc găng đỏ chìm dưới nước.
 
-**Xảy ra.** Tới bờ, có tấm ván bắc qua chỗ nước hở. Tuyết đang rơi mà mặt ván sạch trơn.
+**Xảy ra.** Tới bờ, có tấm ván bắc qua chỗ nước hở. Ở các bờ có vật để lại (màn 4, 5, 7), máy quay hạ xuống gần và người đi dừng lại vài giây; Enter hoặc bấm màn hình để bỏ qua. Tuyết đang rơi mà mặt ván sạch trơn.
 
 **Chữ.**
-- Cạnh chiếc găng: «Подо льдом красная варежка. Левая.» / *A red mitten under the ice. The left one.*
+- Cạnh chiếc găng: «В полынье красная варежка. Левая.» / *A red mitten in the open water. The left one.*
 - Ở tấm ván: «Через воду к берегу лежит доска. Снега на ней нет.» / *A plank lies across the water to the shore. There is no snow on it.*
 
 - *Lần đầu:* tay trái tôi để trần. Vậy tôi từng rơi xuống đây rồi sao?
@@ -169,7 +171,7 @@ Màn hình tối dần. Đồng hồ điểm 12 tiếng. Người theo mồi nh�
 
 ## Mất đồ thì thấy điều khác
 
-Mỗi món bỏ đi đóng một lối và mở một manh mối. Giữ đủ 4 thì hiểu quá khứ rõ hơn, bỏ bớt thì thấy đêm nay rõ hơn. Dòng chữ hiện một lần, vài bước sau khi bỏ.
+Mỗi món bỏ đi đóng một lối và mở một manh mối. Giữ đủ 4 thì hiểu quá khứ rõ hơn, bỏ bớt thì thấy đêm nay rõ hơn. Dòng chữ hiện một lần, vài bước sau khi bỏ. Câu về ánh đèn chờ tới khi có người trên bờ (màn 4 đến 7).
 
 | Bỏ | Mở ra | Chữ |
 |---|---|---|
@@ -283,19 +285,15 @@ Màn hình đầu đổi một chi tiết: quanh chữ НОША hiện thêm hai
 
 **Cần cẩn thận.** Bà không bao giờ là trò cười hay hình ảnh đáng sợ, và game không gọi tên căn bệnh. Màn 3 chỉ nên gây bất an, không phải cảnh hù doạ.
 
-## Việc còn lại
+## Nằm ở đâu trong code
 
-| Phần | Cỡ | Ghi chú từ code hiện tại |
-|---|---|---|
-| Đốm sáng trên bờ | Vừa | Shader có 8 chỗ cho đèn. Màn 4 đến 7 còn trống ít nhất một chỗ, màn 8 kín nhưng không cần đốm sáng |
-| Dây đèn bật tắt được | Vừa | Đang đúc liền trong mesh `HOUSE`, phải tách ra. Đèn cửa sổ đã tách (`WLAMP`) |
-| Bến xe, dấu chân, ván, cốc trà, ghế và rào, ủng | Vừa | Hình khối đơn giản, dựng bằng `Geo` như đồ vật khác |
-| Người đi: tay trần, dép, lưng còng | Nhỏ | `PART.arm` đang dùng chung cho hai tay. `G.lean` cần mức sàn cao hơn |
-| Các dòng chữ của màn 1 đến 8 | Nhỏ | Thêm vào `TX.ru` và `TX.en` |
-| Giữ màu đỏ khi bỏ Краски | Nhỏ | Bỏ bước đưa `FXV.redT` về 0. Ánh đèn cam có thể còn hơi màu, cần chỉnh ngưỡng |
-| Tiếng gió gọi hai âm | Nhỏ | Thêm vào lớp gió có sẵn |
-| Mô tả trên itch.io | Nhỏ | Sửa «письмо от мамы» và *a letter from your mother* thành «письмо с подписью "Мама"» và *a letter signed "Mama"*. Câu cũ là nói dối |
-
-**Nếu thiếu thời gian, bỏ theo thứ tự:** dây đèn tắt một nửa, tiếng gió, tấm ván, cảnh cửa mở ở màn 1.
-
-**Không được bỏ:** đốm sáng cùng cảnh lùi lại ở màn 3, tay trần và chiếc găng, đôi dép. Thiếu chúng thì twist thành vô cớ.
+| Phần | Chỗ trong `index.html` |
+|---|---|
+| Mọi dòng chữ | `TX.ru`, `TX.en`: `thread`, `stranger`, `mitten`, `gift`, `isle`, `cue`, và các mục của màn 9 |
+| Người con trên bờ xa | `C`, `otherStart`, `otherStep`, `otherM` |
+| Sự kiện khi thắp cọc và khi bước | `onLit`, `onLand` |
+| Manh mối khi mất đồ | `cue` |
+| Vật để lại ở bờ | `found`, danh sách `GIFT` |
+| Bến xe, dấu chân, ván, thùng trà, góc hàng rào | `makeScene` |
+| Màn 9 và kết thúc | `give`, `lift`, `landLast`, `ending` |
+| Tục ngữ trên màn hình đầu | `proverb`, lưu ở `nosha_done` |

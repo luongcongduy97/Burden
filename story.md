@@ -1,6 +1,6 @@
 # НОША: cốt truyện
 
-File này mô tả màn 1 đến 8 như đang có trong game. Màn 9, ba kết thúc và các manh mối sắp thêm: xem `story-v2.md`.
+File này là phần mở đầu và lá thư, không lộ twist. Kịch bản đầy đủ của cả game: `story-v2.md`.
 
 Đêm giao thừa. Một người băng qua hồ đóng băng để về căn nhà còn sáng đèn bên kia bờ, mang theo bốn thứ: bài hát, màu sắc, đèn lồng và lá thư của mẹ. Băng mỏng, đồ nặng. Bỏ bớt thì đi dễ hơn, nhưng về tới nơi sẽ còn lại ít hơn.
 
@@ -26,14 +26,14 @@ Bỏ thư thì từ đó chỉ còn tờ giấy nhoè mực.
 ## Lúc bỏ một kỷ vật
 
 - **Песня:** Ты перестаёшь напевать. Дальше только ветер. / *You stop humming. From here on, only wind.*
-- **Краски:** Красный уходит последним. / *Red is the last to go.*
+- **Краски:** Красный держится дольше всех. / *Red holds on the longest.*
 - **Фонарь:** Свет тонет долго. Потом темно. / *The light takes a long time to sink. Then it is dark.*
 - **Письмо:** Чернила расплываются раньше, чем ты успеваешь дочитать. / *The ink runs before you can finish reading.*
 
 ## Lá thư hiện ra trong cảnh
 
-- Dây đèn dưới mái hiên chỉ sáng một nửa số bóng (thư 3).
-- Chiếc đèn của cha đặt trong cửa sổ (thư 6). Mỗi màn căn nhà lại gần hơn.
+- Dây đèn dưới mái hiên (thư 3): sáng đủ tới màn 7, từ màn 8 chỉ còn một nửa số bóng.
+- Chiếc đèn của cha đặt trong cửa sổ (thư 6): có ở màn 1 đến 3 và màn 8, vắng ở màn 4 đến 7. Mỗi màn căn nhà lại gần hơn.
 - Ở ba kết thúc, sau cánh cửa mở là chiếc bàn dọn ba phần (thư 8). Nếu bà còn giữ ít nhất một món thì có pháo hoa xa sau rừng.
 
 ## Sau màn 8

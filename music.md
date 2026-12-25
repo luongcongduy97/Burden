@@ -32,6 +32,8 @@ Tất cả tạo bằng Web Audio lúc chạy, không có file âm thanh. Chỉ 
 | Kỷ vật chìm | Tõm, bọt khí, cộng âm riêng của từng món |
 | Thắp веха | Que diêm và một nốt chuông đúng giọng bài hát |
 | Giao diện, thư | Tiếng giấy sột soạt, tiếng gõ nhẹ |
+| Cửa nhà ở màn 1 | Chuông nhỏ, ba tiếng |
+| Tiếng gọi khi đã mất bài hát | Gió lọc thành hai âm; càng gần nhà càng ra giọng người |
 | Cuối màn 8 | 12 tiếng chuông đồng hồ |
 | Kết thúc | Tiếng cửa mở, pháo hoa nổ xa |
 

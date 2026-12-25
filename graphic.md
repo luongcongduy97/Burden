@@ -12,9 +12,9 @@ Hồ băng 3D nhìn nghiêng từ trên cao, như một mô hình nhỏ trong đ
 | Tuyết | `#C9DAEE` |
 | Cực quang | `#3BE8A0`, `#7A5CFF` |
 | Đèn lồng, вехи, cửa sổ | `#FFB45A`, `#FFD27A` |
-| Mũ len (màu đỏ duy nhất) | `#D8342B` |
+| Mũ, găng, khăn, len trên cọc (màu đỏ chỉ dành cho những thứ này) | `#D8342B` |
 
-Lạnh là hồ, ấm là người và nhà. Bỏ Краски thì màu rút dần, màu đỏ đi sau cùng.
+Lạnh là hồ, ấm là người và nhà. Bỏ Краски thì mọi màu rút hết, chỉ màu đỏ ở lại: mũ, găng, khăn, những sợi len trên cọc.
 
 ## Cảnh
 
@@ -22,7 +22,8 @@ Lạnh là hồ, ấm là người và nhà. Bỏ Краски thì màu rút d�
 - Nhân vật nhỏ, áo xanh, mũ đỏ, kỷ vật mang trên người nên bỏ món nào là thấy thiếu món đó. Càng nặng càng còng và bước càng chậm.
 - Trời có sao và cực quang; cực quang phản chiếu xuống mặt băng.
 - Đèn lồng là nguồn sáng ấm có bóng đổ. Ngoài tầm đèn, vết nứt chìm dưới lớp tuyết mờ.
-- Cọc chưa thắp ánh xanh lạnh, thắp rồi thành vàng ấm.
+- Cọc chưa thắp ánh xanh lạnh, thắp rồi thành vàng ấm. Mỗi cọc buộc một sợi len đỏ, đầu len chỉ về căn nhà.
+- Người thứ hai trên bờ xa: đèn pin trắng lạnh ở màn 2 và 3, đèn vàng ấm từ màn 4 đến 7.
 - Màn chữ mở đầu và kết thúc dùng góc máy thấp để thấy trọn bầu trời, rồi máy bay lên cao khi vào chơi.
 
 ## Vết nứt và băng vỡ
