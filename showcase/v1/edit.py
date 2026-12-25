@@ -54,7 +54,8 @@ for f in range(F0, F1):
     if nxt and nxt['cut'] == 'dip' and left <= 9: im = im * float(sm((left - 1) / 9))
     if f in CAP:
         p = np.asarray(Image.open(f'captions/{f:05d}.png').convert('RGBA'), np.float32); al = p[..., 3:] / 255; y = CAP[f]; k = float(min(1, al.max() * 1.05))
-        if not s.get('title'): im = im * (1 - k * (high if s.get('top') else low))
+        if s.get('title'): k = float(sm((r - 76) / 26))   # the last shot darkens only once its bottom line comes
+        im = im * (1 - k * (high if s.get('top') else low))
         im = im.copy() if not im.flags.writeable else im; im[y:y + p.shape[0]] = im[y:y + p.shape[0]] * (1 - al) + p[..., :3] * al
     if TOTAL - f <= 34: im = im * float(sm((TOTAL - f - 2) / 32))
     enc.stdin.write(np.clip(im + .5, 0, 255).astype(np.uint8).tobytes())
