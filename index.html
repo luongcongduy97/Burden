@@ -1382,9 +1382,11 @@ const Snd=(()=>{
 
  /* the workshop: a worker if there may be one, otherwise a slice at a time between frames */
  const take=(n,r,c)=>{raw[n]=[r,c];const m=/^(box|glass|piano|pizz|bow)(\d+)$/.exec(n);if(m)(tuned[m[1]]=tuned[m[1]]||[]).push(+m[2]);if(A)wire();},done=()=>{brewed=true;waiting.splice(0).forEach(f=>f());};
- const slow=()=>{if(brewed)return;const q=FORGE(SCORE),go=()=>{let t=performance.now();while(q.length&&performance.now()-t<7){const[n,f]=q.shift();if(raw[n])continue;const[r,...c]=f();take(n,r,c);}q.length?setTimeout(go,12):done();};go();};
+ let sliced=false;const slow=()=>{if(brewed||sliced)return;sliced=true;const q=FORGE(SCORE);let was=performance.now();const go=()=>{const t=performance.now(),d=clamp((t-was)*.3,8,60);was=t;while(q.length&&performance.now()-t<d){const[n,f]=q.shift();if(raw[n])continue;const[r,...c]=f();take(n,r,c);}q.length?setTimeout(go,12):done();};go();};
  try{const u=URL.createObjectURL(new Blob([`(${FORGE})(${JSON.stringify(SCORE)}).forEach(([n,f])=>{const[r,...c]=f();postMessage([n,r,c],c.map(x=>x.buffer));});postMessage(0);`],{type:'text/javascript'})),w=new Worker(u);
-  w.onmessage=e=>{if(e.data)take(...e.data);else{done();w.terminate();URL.revokeObjectURL(u);}};w.onerror=e=>{e.preventDefault();w.terminate();slow();};}catch(e){slow();}
+  w.onmessage=e=>{if(e.data)take(...e.data);else{done();w.terminate();URL.revokeObjectURL(u);}};w.onerror=e=>{e.preventDefault();w.terminate();slow();};
+  /* a worker that was let in but never says a word */
+  setTimeout(()=>{if(!Object.keys(raw).length&&!brewed){w.terminate();slow();}},5000);}catch(e){slow();}
  const get=n=>{if(made[n])return made[n];const q=raw[n];if(!q)return null;const b=A.createBuffer(q[1].length,q[1][0].length,q[0]);q[1].forEach((c,i)=>b.getChannelData(i).set(c));raw[n]=[1];return made[n]=b;};
 
  function init(){
