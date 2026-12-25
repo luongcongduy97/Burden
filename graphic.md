@@ -26,6 +26,28 @@ Lạnh là hồ, ấm là người và nhà. Bỏ Краски thì mọi màu r
 - Người thứ hai trên bờ xa: đèn pin trắng lạnh ở màn 2 và 3, đèn vàng ấm từ màn 4 đến 7.
 - Màn chữ mở đầu và kết thúc dùng góc máy thấp để thấy trọn bầu trời, rồi máy bay lên cao khi vào chơi.
 
+## Model
+
+Mọi model đều do code dựng lúc tải trang, bằng lớp `Geo` trong `index.html`. Cách làm học từ game bể cá (three.js) của tác giả, viết lại cho WebGL2 thuần:
+
+| Kỹ thuật | Hàm | Dùng cho |
+|---|---|---|
+| Thân mềm từ hàm khoảng cách (SDF), lưới surface nets, pháp tuyến theo độ dốc | `sdf`, `robe`, `faceF` | Áo, mặt, tay, tóc, ba lô, ủng, dép |
+| Khối bo cạnh để viền bắt sáng | `box` | Ván, khung cửa, thùng, hàng rào |
+| Ống và dây đai chạy theo đường cong | `tube` | Gậy, quai ba lô, khăn, nơ len, dây đèn |
+| Tiện tròn, giữ góc cứng, bẻ được vành | `lathe` | Đèn, kèn, cốc, gỗ tròn, gờ len của mũ |
+| Tấm lưới tự tính pháp tuyến | `skin` | Tuyết mái nhà, rèm, khăn bàn, cành thông |
+| Lông và len bằng chùm sợi nhỏ | `tufts`, `furry` | Cổ áo, gấu áo, quả bông |
+| Bóng khe nướng sẵn vào từng đỉnh | `bake` | Tất cả, trừ mặt đất và băng |
+| Chất liệu: vải, len đan, lông, gỗ, kim loại, da, men, lá, lửa, băng, da thuộc | `of(...)` và shader `obj` | Mọi vật rắn |
+
+- **Rừng thông** vẽ bằng instancing: 3 mức chi tiết, mỗi mức 3 dáng cây, đung đưa theo gió. Cây ngoài khung hình bị bỏ qua.
+- **Bóng trăng** của đất, rừng và nhà chỉ vẽ một lần mỗi màn; mỗi khung hình chỉ thêm bóng người, cọc và cánh cửa.
+- **Hạt nhỏ** (vân gỗ, mũi len) tự tắt khi nhìn từ xa nên không bị lấp lánh nhiễu.
+- **Mất Краски:** shader chỉ giữ màu ở những thứ vốn là len đỏ. Gỗ nâu dưới ánh đèn cũng thành xám.
+
+Chi tiết phục vụ cốt truyện, đừng bỏ khi sửa model: tay trái để trần, dép vải rồi ủng dạ, nơ len trên cọc, một đầu khăn bị tháo len, chuông nhỏ trên cửa, bức tranh hồ và mũ đỏ trong phòng, bàn ba đĩa, một nửa dây đèn tắt ở màn 8.
+
 ## Vết nứt và băng vỡ
 
 - Băng càng yếu càng trong, càng tối và càng nhiều nhánh nứt.
