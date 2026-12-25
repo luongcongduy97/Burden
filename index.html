@@ -1166,7 +1166,7 @@ addEventListener('keydown',ev=>{
  if(DIRS[c]){const L=G.L,[dx,dy]=DIRS[c],b=G.mv&&G.mv.to!==undefined?G.mv.to:G.p,x=b%L.w+dx,y=(b/L.w|0)+dy;if(ev.repeat&&G.mv)return;if(x>=0&&y>=0&&x<L.w&&y<L.h)go(y*L.w+x);return;}
  if(c==='KeyR')restart();const n=/^(Digit|Numpad)([1-4])$/.exec(c);if(n)press(+n[2]-1);
  if(c==='Escape'&&G.arm>=0){G.arm=-1;hud();say(null);}});
-$('start').onclick=startGame;$('cont').onclick=resume;$('cnext').onclick=walkOn;$('again').onclick=again;$('blang').onclick=ev=>{setLang();Snd.ui();if(ev.detail)$('blang').blur();};$('bsnd').onclick=()=>{Snd.toggle();sndUI();};$('breset').onclick=()=>{restart();$('breset').blur();};
+$('start').onclick=startGame;$('cont').onclick=resume;$('cnext').onclick=walkOn;$('again').onclick=again;$('blang').onclick=ev=>{setLang();Snd.ui();if(ev.detail)$('blang').blur();};$('bsnd').onclick=ev=>{Snd.toggle();sndUI();if(ev.detail)$('bsnd').blur();};$('breset').onclick=()=>{restart();$('breset').blur();};
 let credBack=null;for(const b of['bcred','ecred'])$(b).onclick=()=>{credBack=$(b);show('cred',1);Snd.ui();$('cback').focus();};$('cback').onclick=()=>{show('cred',0);Snd.ui();credBack&&credBack.focus();};
 
 /* ============================== LOOP ============================== */
