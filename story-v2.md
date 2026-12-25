@@ -1,6 +1,6 @@
 # НОША: kịch bản cốt truyện, bản 2
 
-Đề xuất, chưa đưa vào game. `story.md` vẫn mô tả bản đang chạy. **File này lộ toàn bộ twist.**
+**File này lộ toàn bộ twist.** Đã có trong game: cảnh ngồi nghỉ cuối màn 8, màn 9, ba kết thúc. Chưa có: manh mối ở màn 1 đến 8, manh mối khi mất đồ, chi tiết sau khi phá đảo.
 
 ## Twist
 
@@ -196,7 +196,7 @@ Thư trước kết thúc bằng chữ «Мама». Tờ này mở đầu bằn
 
 Người chơi bấm phím. **Người bước đi là người khác**, tay cầm đèn, quàng khăn đỏ đã gỡ mất một nửa.
 
-Màu sắc, ánh đèn, tiếng ngân nga đều trở lại, kể cả khi đã bỏ hết. Đây là mắt và tai của người con.
+Màu sắc và ánh đèn trở lại ngay, kể cả khi đã bỏ hết. Đây là mắt của người con. Riêng tiếng ngân nga im cho tới khi trao món đầu tiên, và mỗi món trao thêm thì nhạc dày thêm một lớp.
 
 **3. Bà lùi lại.** Tới gần một ô: «Она отодвигается, ближе к воде.» / *She shrinks back, closer to the water.* Chữ «она» đầu tiên trong game.
 
@@ -215,15 +215,15 @@ Các ô mở lần lượt. Trao một món thì bà cho lại gần thêm một
 | 3 | «Ты ставишь фонарь на лёд, чтобы было видно твоё лицо.» / *You set the lantern on the ice so she can see your face.* | «Она поднимает свой. Два огня.» / *She lifts hers. Two lights.* | «Она щурится. Больше не отодвигается.» / *She squints. She no longer shrinks back.* |
 | 4 | «Подарков не надо, — говоришь ты. — Хоть с пустыми руками, только приходи.» / *"No presents," you say. "Come empty-handed if you must, only come."* | «Она ведёт пальцем по письму. Слово в слово.» / *She follows the letter with her finger. Word for word.* | «"Это вам мама написала?"» / *"Did your mama write you that?"* |
 
-**5. Cõng.** Người con quay lưng, khuỵu xuống. Bốn ô túi đồ nhập thành một, biểu tượng là chiếc mũ len đỏ, nhãn: **«Мама»**.
+**5. Cõng.** Bà đưa hai tay lên. Người con quay lưng, khuỵu xuống (bước về phía bà, hoặc đợi vài giây thì tự diễn ra). Bốn ô túi đồ nhập thành một, biểu tượng là chiếc mũ len đỏ, nhãn: **«Мама»**.
 
 Đây là khoảnh khắc twist. Không nhạc nhấn, không chữ nào khác. Nó cũng trả lời luôn câu hỏi ở phím 4.
 
 Người chơi bấm 1 để bỏ thì chỉ hiện: «Нет.» / *No.*
 
-**6. Đường về.** Cũng mấy ô băng đó, giờ mang thêm một người. Người chơi đã học suốt tám màn rằng nặng hơn thì băng vỡ, nên sẽ nín thở. **Vết nứt không sâu thêm chút nào.** Đó là câu tục ngữ, kể bằng luật chơi.
+**6. Đường về.** Cũng mấy ô băng đó, giờ mang thêm một người. Người chơi đã học suốt tám màn rằng nặng hơn thì băng vỡ, nên sẽ nín thở. Tảng đầu tiên rung lên như mọi tảng băng sắp vỡ, rồi vẫn đỡ được. **Vết nứt không sâu thêm chút nào.** Đó là câu tục ngữ, kể bằng luật chơi.
 
-Nhạc chạy hết lời một rồi dừng ở khoảng lặng quen thuộc, đúng lúc tới cửa.
+Nhạc vẫn chỉ có lời một và khoảng lặng quen thuộc sau đó.
 
 ## Ba kết thúc
 
@@ -283,21 +283,19 @@ Màn hình đầu đổi một chi tiết: quanh chữ НОША hiện thêm hai
 
 **Cần cẩn thận.** Bà không bao giờ là trò cười hay hình ảnh đáng sợ, và game không gọi tên căn bệnh. Màn 3 chỉ nên gây bất an, không phải cảnh hù doạ.
 
-## Việc cần làm nếu duyệt
+## Việc còn lại
 
 | Phần | Cỡ | Ghi chú từ code hiện tại |
 |---|---|---|
-| Màn 9: đổi nhân vật, trao bốn món, cõng về | Lớn | Phần đáng làm nhất. Màu và ánh đèn trở lại chỉ cần đổi các giá trị `FXV` |
 | Đốm sáng trên bờ | Vừa | Shader có 8 chỗ cho đèn. Màn 4 đến 7 còn trống ít nhất một chỗ, màn 8 kín nhưng không cần đốm sáng |
-| Đèn cửa sổ và dây đèn bật tắt được | Vừa | Đang đúc liền trong mesh `HOUSE`, phải tách ra |
+| Dây đèn bật tắt được | Vừa | Đang đúc liền trong mesh `HOUSE`, phải tách ra. Đèn cửa sổ đã tách (`WLAMP`) |
 | Bến xe, dấu chân, ván, cốc trà, ghế và rào, ủng | Vừa | Hình khối đơn giản, dựng bằng `Geo` như đồ vật khác |
 | Người đi: tay trần, dép, lưng còng | Nhỏ | `PART.arm` đang dùng chung cho hai tay. `G.lean` cần mức sàn cao hơn |
-| Tóc bạc dưới mũ | Nhỏ | Lấy lại phần đầu của mẫu `MAMA` |
-| Ba kết thúc và các dòng chữ | Nhỏ | Thay trong `TX.ru` và `TX.en` |
+| Các dòng chữ của màn 1 đến 8 | Nhỏ | Thêm vào `TX.ru` và `TX.en` |
 | Giữ màu đỏ khi bỏ Краски | Nhỏ | Bỏ bước đưa `FXV.redT` về 0. Ánh đèn cam có thể còn hơi màu, cần chỉnh ngưỡng |
 | Tiếng gió gọi hai âm | Nhỏ | Thêm vào lớp gió có sẵn |
 | Mô tả trên itch.io | Nhỏ | Sửa «письмо от мамы» và *a letter from your mother* thành «письмо с подписью "Мама"» và *a letter signed "Mama"*. Câu cũ là nói dối |
 
 **Nếu thiếu thời gian, bỏ theo thứ tự:** dây đèn tắt một nửa, tiếng gió, tấm ván, cảnh cửa mở ở màn 1.
 
-**Không được bỏ:** màn 9, đốm sáng cùng cảnh lùi lại ở màn 3, tay trần và chiếc găng, đôi dép, ba kết thúc mới. Thiếu một trong số này thì twist thành vô cớ.
+**Không được bỏ:** đốm sáng cùng cảnh lùi lại ở màn 3, tay trần và chiếc găng, đôi dép. Thiếu chúng thì twist thành vô cớ.

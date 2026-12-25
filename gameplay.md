@@ -39,7 +39,9 @@ Số bước ít nhất khi còn 4 / 3 / 2 / 1 / 0 kỷ vật. Hàm `checkLevels
 | 7 | Где тонко / Where It's Thin | 8×6 | 3 | 22/20/20/16/16 | Tên lấy từ câu tục ngữ «где тонко, там и рвётся» |
 | 8 | Огни на том берегу / Lights Across the Water | 8×6 | 4 | 22/22/22/18/16 | Căn nhà ngay trước mặt, lối tắt chỉ mở khi đã bỏ gần hết |
 
-Kết thúc tính theo số kỷ vật khi tới cửa: 4, 1 đến 3, hoặc 0.
+**Màn 9. Своя ноша / One's Own.** Không phải câu đố và không thể thua, nên `checkLevels()` không tính màn này. Bản đồ nằm ở `LAST`. Phím 1 đến 4 lúc này là *trao*, cũng bấm hai lần, mở lần lượt; mỗi món trao thì được lại gần thêm một ô. Đường về không làm mòn băng. Enter hoặc bấm màn hình bỏ qua cảnh nghỉ cuối màn 8 và hiện nhanh chữ ở kết thúc. Chi tiết trong `story-v2.md` (lộ twist).
+
+Kết thúc tính theo số kỷ vật còn giữ khi xong màn 8: 4, 1 đến 3, hoặc 0.
 
 ## Trang itch.io
 

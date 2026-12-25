@@ -1,5 +1,7 @@
 # НОША: cốt truyện
 
+File này mô tả màn 1 đến 8 như đang có trong game. Màn 9, ba kết thúc và các manh mối sắp thêm: xem `story-v2.md`.
+
 Đêm giao thừa. Một người băng qua hồ đóng băng để về căn nhà còn sáng đèn bên kia bờ, mang theo bốn thứ: bài hát, màu sắc, đèn lồng và lá thư của mẹ. Băng mỏng, đồ nặng. Bỏ bớt thì đi dễ hơn, nhưng về tới nơi sẽ còn lại ít hơn.
 
 **Trả lời chủ đề:** thứ mong manh không phải băng, mà là lý do để về nhà.
@@ -32,24 +34,10 @@ Bỏ thư thì từ đó chỉ còn tờ giấy nhoè mực.
 
 - Dây đèn dưới mái hiên chỉ sáng một nửa số bóng (thư 3).
 - Chiếc đèn của cha đặt trong cửa sổ (thư 6). Mỗi màn căn nhà lại gần hơn.
-- Ở cả ba kết thúc, người mẹ đứng ở cửa. Nếu còn giữ ít nhất một món thì có pháo hoa xa sau rừng.
+- Ở ba kết thúc, sau cánh cửa mở là chiếc bàn dọn ba phần (thư 8). Nếu bà còn giữ ít nhất một món thì có pháo hoa xa sau rừng.
 
-## Ba kết thúc
+## Sau màn 8
 
-**1. «Донесено» / Carried Home (giữ đủ 4)**
-Плечи болят. Дверь открывается раньше, чем ты стучишь. Мама напевает и сбивается на втором куплете. Ты подхватываешь.
-*Your shoulders ache. The door opens before you knock. Mama is humming and stumbles at the second verse. You pick it up.*
-Lời hai của bài hát chỉ vang lên ở kết thúc này.
+Người đội mũ đỏ lên tới mỏm đất cuối và ngồi xuống: «До дома шагов двадцать. Ты садишься передохнуть.» Đồng hồ điểm 12 tiếng, rồi tới màn 9 «Своя ноша».
 
-**2. «Сколько хватило сил» / As Much As You Could (giữ 1 đến 3)**
-За столом три тарелки. Мама смотрит на твои руки и не спрашивает, где остальное.
-*Three plates on the table. Mama looks at your hands and does not ask where the rest is.*
-Thêm một câu cho mỗi thứ đã mất:
-- Песня: Она начинает петь. Ты не узнаёшь мелодию. / *She begins to sing. You don't recognise the tune.*
-- Краски: В прихожей висит шарф. Мама говорит, что красный. / *A scarf hangs in the hall. Mama says it is red.*
-- Фонарь: Отец убирает фонарь с окна и долго смотрит на лёд. / *Father takes the lantern from the window and looks at the ice for a long time.*
-- Письмо: Ты стоишь на пороге и не помнишь, кто тебя звал. / *You stand on the doorstep and cannot remember who called you.*
-
-**3. «Налегке» / Travelling Light (bỏ hết)**
-Идти было легко. В окне свет, за дверью кто-то напевает и сбивается. Ты стоишь и не помнишь, зачем сюда идти. Дверь всё равно открывается.
-*The walk was easy. There is light in the window, and behind the door someone hums and loses the tune. You stand there and cannot remember why you came. The door opens anyway.*
+**Từ đây lộ twist.** Người chơi điều khiển người khác, đi từ phía nhà ra. Kịch bản và toàn bộ chữ của màn 9 cùng ba kết thúc («Донесено», «Сколько хватило сил», «Налегке») nằm trong `story-v2.md`.

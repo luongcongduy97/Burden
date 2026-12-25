@@ -17,6 +17,8 @@ Tất cả tạo bằng Web Audio lúc chạy, không có file âm thanh. Chỉ 
 - Giai điệu luôn dừng trước lời hai. **Lời hai chỉ vang lên ở kết thúc giữ đủ 4 món.**
 - Bỏ Песня: nhạc chậm lại, tụt cao độ, chìm xuống nước rồi tắt. Từ đó chỉ còn gió.
 - Còn càng ít đồ, gió càng rõ.
+- Màn 9 bắt đầu im lặng. Trao món đầu tiên thì lời một trở lại, mỗi món trao thêm một lớp nhạc.
+- Kết thúc giữ đủ 4: bốn nhịp cuối của lời một, im khoảng ba giây rưỡi, rồi lời hai.
 
 ## Hiệu ứng
 
@@ -30,7 +32,8 @@ Tất cả tạo bằng Web Audio lúc chạy, không có file âm thanh. Chỉ 
 | Kỷ vật chìm | Tõm, bọt khí, cộng âm riêng của từng món |
 | Thắp веха | Que diêm và một nốt chuông đúng giọng bài hát |
 | Giao diện, thư | Tiếng giấy sột soạt, tiếng gõ nhẹ |
-| Kết thúc | 12 tiếng chuông đồng hồ, tiếng cửa mở, pháo hoa nổ xa |
+| Cuối màn 8 | 12 tiếng chuông đồng hồ |
+| Kết thúc | Tiếng cửa mở, pháo hoa nổ xa |
 
 ## Kỹ thuật
 
