@@ -1,0 +1,8 @@
+clips/
+captions/
+preview/
+music_raw.wav
+music.wav
+*.mp4
+*.log
+__pycache__/
