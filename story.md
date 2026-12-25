@@ -28,6 +28,12 @@ Bỏ thư thì từ đó chỉ còn tờ giấy nhoè mực.
 - **Фонарь:** Свет тонет долго. Потом темно. / *The light takes a long time to sink. Then it is dark.*
 - **Письмо:** Чернила расплываются раньше, чем ты успеваешь дочитать. / *The ink runs before you can finish reading.*
 
+## Lá thư hiện ra trong cảnh
+
+- Dây đèn dưới mái hiên chỉ sáng một nửa số bóng (thư 3).
+- Chiếc đèn của cha đặt trong cửa sổ (thư 6). Mỗi màn căn nhà lại gần hơn.
+- Ở cả ba kết thúc, người mẹ đứng ở cửa. Nếu còn giữ ít nhất một món thì có pháo hoa xa sau rừng.
+
 ## Ba kết thúc
 
 **1. «Донесено» / Carried Home (giữ đủ 4)**

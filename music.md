@@ -4,7 +4,7 @@ Tất cả tạo bằng Web Audio lúc chạy, không có file âm thanh. Chỉ 
 
 ## Bài hát (Песня)
 
-Điệu ru nhịp 3/4, rê thứ, khoảng 72 BPM, như một hộp nhạc cũ. Lớp nhạc dày dần theo đường về nhà:
+Điệu ru nhịp 3/4, rê thứ, 74 BPM, như một hộp nhạc cũ. Lớp nhạc dày dần theo đường về nhà:
 
 | Lớp | Vào từ màn | Cách tạo |
 |---|---|---|
@@ -30,7 +30,7 @@ Tất cả tạo bằng Web Audio lúc chạy, không có file âm thanh. Chỉ 
 | Kỷ vật chìm | Tõm, bọt khí, cộng âm riêng của từng món |
 | Thắp веха | Que diêm và một nốt chuông đúng giọng bài hát |
 | Giao diện, thư | Tiếng giấy sột soạt, tiếng gõ nhẹ |
-| Kết thúc | 12 tiếng chuông đồng hồ, tiếng cửa mở |
+| Kết thúc | 12 tiếng chuông đồng hồ, tiếng cửa mở, pháo hoa nổ xa |
 
 ## Kỹ thuật
 

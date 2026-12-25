@@ -6,26 +6,27 @@
 - Bước lên ô có độ bền nhỏ hơn trọng lượng: băng vỡ, chơi lại màn. Nếu không, độ bền giảm đúng bằng trọng lượng.
 - Độ bền chỉ thể hiện bằng vết nứt và màu băng. Ô ban đầu có 5 loại, từ dày (10) tới mỏng tang (2). Ô kề bên không chịu nổi bạn thì rung nhẹ và rỉ nước.
 - Bỏ kỷ vật lúc nào cũng được, mất vĩnh viễn trong lượt chơi. Chơi lại màn thì trả về hành trang lúc vào màn.
-- **Вехи (đề xuất thêm):** cọc đèn cắm trên băng. Phải thắp hết các cọc thì cửa sang bờ mới mở.
-
-Lý do thêm вехи: nếu chỉ cần tới đích thì đường ngắn nhất không bao giờ bước lại ô nào, nên việc băng mòn dần không ảnh hưởng gì. Tôi đã thử 4381 ca giải được trên bản đồ ngẫu nhiên và không ca nào cần bước lại. Có cọc đèn thì phải vòng ra vòng vào, và mỗi bước mới thật sự có giá.
+- **Вехи:** cọc đèn cắm trên băng. Phải thắp hết các cọc thì lối sang bờ mới mở. Nhờ vậy người chơi phải vòng ra vòng vào trên cùng lớp băng, và mỗi bước mới thật sự có giá.
+- Đảo tuyết giữa hồ chịu mọi sức nặng, bước lại bao nhiêu lần cũng được.
+- Ngoài tầm đèn, vết nứt không hiện rõ. Cọc đã thắp soi sáng các ô quanh nó.
+- Tiến trình tự lưu khi sang màn mới; màn hình đầu có nút «Продолжить».
 
 | Bỏ | Mất trong game |
 |---|---|
 | 1 Песня | Nhạc tắt, chỉ còn gió |
 | 2 Краски | Thế giới thành đen trắng |
-| 3 Фонарь | Tầm nhìn từ khoảng 3 ô còn 1 ô |
+| 3 Фонарь | Chỉ thấy vết nứt trong 1 ô thay vì khoảng 3 ô, xung quanh tối lại |
 | 4 Письмо | Mất các đoạn thư và lý do về nhà |
 
 ## Điều khiển
 
 - Đi: phím mũi tên, WASD, hoặc bấm vào ô kề.
 - Bỏ kỷ vật: phím 1 đến 4 hoặc bấm biểu tượng, **bấm lần hai để xác nhận** (tránh lỡ tay).
-- R: chơi lại màn. M: tắt tiếng. Nút RU/EN: đổi ngôn ngữ.
+- Enter hoặc phím cách: đi tiếp. R: chơi lại màn. Esc: thôi không bỏ. M: tắt tiếng. Nút RU/EN: đổi ngôn ngữ.
 
 ## 8 màn
 
-Số bước ít nhất khi còn 4 / 3 / 2 / 1 / 0 kỷ vật. Solver đã xác nhận cả 8 màn giải được ở cả 5 mức.
+Số bước ít nhất khi còn 4 / 3 / 2 / 1 / 0 kỷ vật. Hàm `checkLevels()` trong `index.html` xác nhận cả 8 màn giải được ở cả 5 mức (gõ vào console của trình duyệt để chạy lại).
 
 | # | Tên | Cỡ | Вехи | Số bước | Ý chính |
 |---|---|---|---|---|---|
@@ -50,7 +51,7 @@ Kết thúc tính theo số kỷ vật khi tới cửa: 4, 1 đến 3, hoặc 0.
 >
 > Отпустишь песню — стихнет музыка. Краски — мир станет чёрно-белым. Фонарь — темнота подойдёт ближе. Письмо — забудется, зачем идти.
 >
-> 8 переходов, 10–15 минут, 3 финала. Играется в браузере, лучше в наушниках.
+> 8 переходов, 10–15 минут, 3 финала. Играется в браузере, лучше в наушниках. Прогресс сохраняется. Есть английский язык.
 >
 > **Управление:** стрелки, WASD или клик по соседней льдине. 1–4 — отпустить вещь. R — начать переход заново.
 
@@ -62,7 +63,7 @@ Kết thúc tính theo số kỷ vật khi tới cửa: 4, 1 đến 3, hoặc 0.
 >
 > Let go of the song and the music stops. The colours, and the world turns black and white. The lantern, and the dark moves closer. The letter, and you forget why you are walking.
 >
-> 8 crossings, 10–15 minutes, 3 endings. Plays in the browser, best with headphones.
+> 8 crossings, 10–15 minutes, 3 endings. Plays in the browser, best with headphones. Progress is saved. The game is in Russian and English.
 >
 > **Controls:** arrows, WASD, or click a neighbouring tile. 1–4 to let go of an item. R to restart the crossing.
 

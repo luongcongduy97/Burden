@@ -19,16 +19,18 @@ Lạnh là hồ, ấm là người và nhà. Bỏ Краски thì màu rút d�
 ## Cảnh
 
 - Lưới tảng băng, bờ tuyết, rừng thông, căn nhà sáng đèn ở xa. Mỗi màn căn nhà gần và to hơn.
-- Nhân vật nhỏ, áo sẫm, mũ đỏ, kỷ vật đeo trên lưng. Càng nặng càng còng và bước càng chậm.
+- Nhân vật nhỏ, áo xanh, mũ đỏ, kỷ vật mang trên người nên bỏ món nào là thấy thiếu món đó. Càng nặng càng còng và bước càng chậm.
 - Trời có sao và cực quang; cực quang phản chiếu xuống mặt băng.
-- Đèn lồng là nguồn sáng ấm có bóng đổ. Ngoài tầm đèn, vết nứt chìm vào tối.
+- Đèn lồng là nguồn sáng ấm có bóng đổ. Ngoài tầm đèn, vết nứt chìm dưới lớp tuyết mờ.
+- Cọc chưa thắp ánh xanh lạnh, thắp rồi thành vàng ấm.
+- Màn chữ mở đầu và kết thúc dùng góc máy thấp để thấy trọn bầu trời, rồi máy bay lên cao khi vào chơi.
 
 ## Vết nứt và băng vỡ
 
 - Băng càng yếu càng trong, càng tối và càng nhiều nhánh nứt.
 - Khi bước, vết nứt chạy ra từ bàn chân kèm một vệt sáng ngắn.
 - Khi vỡ: ô tách thành mảnh, mảnh nghiêng và chìm, nước bắn, máy quay rung nhẹ.
-- Kỷ vật bị bỏ chìm chậm dưới lớp băng, còn nhìn thấy mờ dần.
+- Kỷ vật bị bỏ chìm chậm dưới lớp băng, còn nhìn thấy mờ dần. Đèn lồng chìm vẫn hắt sáng lên qua băng một lúc lâu.
 
 ## Kỹ thuật lấy từ file tham khảo
 
