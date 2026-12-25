@@ -80,7 +80,7 @@ Chữ mới ghi dạng RU / EN. Đoạn thư từng màn giữ nguyên như `sto
 
 ### 1. Берег / The Shore
 
-**Thấy.** Biển xe buýt cũ, bảng giờ phủ tuyết. Con đường sau lưng phẳng lì, không vết bánh xe. Chỉ có một hàng dấu chân, đi **từ hồ lên bến**. Bến và dấu chân có ngay trên màn hình đầu. Góc phong bì có con tem «Почта СССР, 5 коп.»
+**Thấy.** Biển xe buýt cũ, bảng giờ phủ tuyết. Con đường sau lưng phẳng lì, không vết bánh xe. Chỉ có một hàng dấu chân, đi **từ hồ lên bến**. Bến và dấu chân có ngay trên màn hình đầu. Góc phong bì có con tem «Почта СССР, 5 коп.» / *USSR POST, 5 kop.*
 
 **Xảy ra.** Đi được vài bước, cửa ngôi nhà bên kia hồ hé ra một vệt sáng, có bóng người đứng trong đó, có tiếng chuông nhỏ, rồi khép lại.
 
@@ -140,7 +140,7 @@ Chữ mới ghi dạng RU / EN. Đoạn thư từng màn giữ nguyên như `sto
 **Xảy ra.** Mỗi lần ghé đảo có một hành động, đốm sáng trên bờ đứng yên chờ:
 
 1. «Синяя оградка, скамейка. Одно место очищено от снега.» / *A little blue fence, a bench. One seat has been cleared of snow.*
-2. «Ты поправляешь фонарь на столбике. Для порядка.» / *You set the lantern on its post straight. Just to keep things in order.*
+2. «Ты поправляешь фонарь на столбике. Для порядка.» / *You straighten the lantern on its post. Just to keep things in order.*
 3. «Ты садишься с краю, чтобы хватило места двоим.» / *You sit at the very edge, to leave room for two.*
 
 Câu 2 lặp lại lời người cha trong thư của chính màn này.
@@ -190,7 +190,7 @@ Màn mới, ngắn, không thể thua. Twist nằm ở đây và **người chơ
 
 > МАМА БУДУ ТРИДЦАТЬ ПЕРВОГО ПОСЛЕДНИМ АВТОБУСОМ ТЧК ВСТРЕЧАЙ ФОНАРЕМ
 >
-> *MAMA ARRIVING THIRTY FIRST LAST BUS STOP MEET ME WITH LANTERN*
+> *MAMA AM ARRIVING THIRTY FIRST BY LAST BUS STOP MEET ME WITH LANTERN*
 
 Thư trước kết thúc bằng chữ «Мама». Tờ này mở đầu bằng đúng chữ đó. Bức điện luôn đọc được, kể cả khi người chơi đã bỏ thư.
 
@@ -270,7 +270,7 @@ Luôn khép lại bằng: «Она гладит шарф. "Тёплый. Кто 
 
 ## Sau khi phá đảo
 
-Màn hình đầu đổi một chi tiết: quanh chữ НОША hiện thêm hai mẩu chữ nhỏ thành «своя **НОША** не тянет». Bản tiếng Anh thêm dòng *One's own burden weighs nothing.* Mọi thứ khác giữ nguyên để người chơi tự thấy lại các manh mối.
+Màn hình đầu đổi một chi tiết: quanh chữ НОША hiện thêm hai mẩu chữ nhỏ thành «своя **НОША** не тянет». Bản tiếng Anh (logo là BURDEN) thêm dòng *One's own burden weighs nothing.* Mọi thứ khác giữ nguyên để người chơi tự thấy lại các manh mối.
 
 ## Kiểm tra lô-gic
 

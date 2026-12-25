@@ -72,6 +72,7 @@ button:focus-visible{outline:2px solid var(--warm);outline-offset:3px;border-rad
 #card .let{max-width:27em;padding:1em 1.35em 1.05em;background:#e9e2d0;color:#2b2a33;font-style:italic;font-size:1.16em;line-height:1.5;border-radius:2px;transform:rotate(-.7deg);box-shadow:0 .5em 1.6em rgba(0,0,0,.45)}
 /* a five-kopeck stamp: the letter is older than it looks */
 #card .let:not(.tele)::before{content:"ПОЧТА СССР\A 5 коп.";white-space:pre;position:absolute;right:1.2em;top:-2.5em;width:7.6em;padding:.75em 0 .6em;text-align:center;font:400 .62em/1.35 Georgia,"PT Serif",serif;font-style:normal;color:#7a2a22;background:radial-gradient(circle at 50% 50%,#e3d3ae 58%,#d6c08f);outline:.22em dotted #f4eddb;outline-offset:-.05em;transform:rotate(3deg);box-shadow:0 .15em .5em rgba(0,0,0,.35)}
+#card .let:not(.tele):lang(en)::before{content:"USSR POST\A 5 kop."}
 #card .let.wet::before{filter:grayscale(.7) brightness(.85)}
 #card .let.wet{background:#b9bcbd;color:#4a5262;filter:none}
 #card .let.wet em{filter:blur(.24em);opacity:.6}
@@ -100,7 +101,7 @@ button:focus-visible{outline:2px solid var(--warm);outline-offset:3px;border-rad
 #black{position:fixed;inset:0;background:#02040a;pointer-events:none;opacity:1;transition:opacity .8s}
 #black.off{opacity:0}
 #nogl{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:2em;background:#04070f;z-index:9}
-@media (max-aspect-ratio:3/4){#end{background:linear-gradient(to top,rgba(3,6,14,.92) 34%,transparent 54%)}#end p{max-width:none}:root{--u:clamp(12px,3.3vw,22px)}#title h1{font-size:23vw}#title h1 .post{display:block;text-align:right;margin:.15em 1.2em 0 0;line-height:1}.it{width:5.2em}}
+@media (max-aspect-ratio:3/4){#end{background:linear-gradient(to top,rgba(3,6,14,.92) 34%,transparent 54%)}#end p{max-width:none}:root{--u:clamp(12px,3.3vw,22px)}#title h1{font-size:23vw}#title h1:lang(en){font-size:17vw}#title h1 .post{display:block;text-align:right;margin:.15em 1.2em 0 0;line-height:1}.it{width:5.2em}}
 @media (prefers-reduced-motion:reduce){.layer,.it,#say,#end p,#end .row{transition-duration:.01s}.it.ask{animation:none}}
 </style>
 </head>
@@ -114,7 +115,7 @@ button:focus-visible{outline:2px solid var(--warm);outline-offset:3px;border-rad
 <div id="say" class="off" role="status" aria-live="polite"></div>
 
 <section id="title" class="layer off">
-  <header><h1><small class="pre" id="pre" hidden>своя</small>НОША<small class="post" id="post" hidden>не тянет</small></h1><p class="prov" id="prov" hidden></p><p class="sub" data-t="sub"></p></header>
+  <header><h1><small class="pre" id="pre" hidden>своя</small><span data-t="title">НОША</span><small class="post" id="post" hidden>не тянет</small></h1><p class="prov" id="prov" hidden></p><p class="sub" data-t="sub"></p></header>
   <div class="row"><button class="go" id="start" data-t="start"></button><button class="link" id="cont" hidden></button><button class="link" id="bcred" data-t="credits"></button></div>
 </section>
 
@@ -143,7 +144,7 @@ button:focus-visible{outline:2px solid var(--warm);outline-offset:3px;border-rad
 'use strict';
 /* ============================== TEXT ============================== */
 const TX={
-ru:{sub:'Новогодняя ночь. На том берегу ещё горит окно. Лёд тонкий, а ноша тяжёлая.',start:'Выйти на лёд',cont:'Продолжить',credits:'Титры',walk:'Идти дальше',again:'Пройти снова',back:'Назад',
+ru:{title:'НОША',wet:'омнишвлтре',sub:'Новогодняя ночь. На том берегу ещё горит окно. Лёд тонкий, а ноша тяжёлая.',start:'Выйти на лёд',cont:'Продолжить',credits:'Титры',walk:'Идти дальше',again:'Пройти снова',back:'Назад',
  crossing:'Переход',items:['Песня','Краски','Фонарь','Письмо'],reset:'Начать переход заново (R)',snd:'Звук (M)',lang:'Switch to English',lampsA:(a,b)=>`Вехи: зажжено ${a} из ${b}`,
  names:['Берег','Первая веха','Короткий путь','Полынья','Рыбацкие лунки','Остров','Где тонко','Огни на том берегу','Своя ноша'],
  letter:['Здравствуй, родной мой человек. Снега у нас до самых окон.','По озеру поставили вехи. Иди от огня к огню и не спеши: лёд любит терпеливых.','Гирлянду достали. Половина не горит, а всё равно красиво.','Напеваю нашу песню и всё время забываю второй куплет. Ты ведь помнишь?','К твоей красной шапке я связала шарф. Висит в прихожей, ждёт.','Отец каждый вечер ставит фонарь на окно. Говорит, для порядка.','Подарков не надо. Приходи хоть с пустыми руками, только приходи.','Стол накрываю на троих. Свет не гашу. Мама.'],
@@ -168,20 +169,20 @@ ru:{sub:'Новогодняя ночь. На том берегу ещё гори
  lost:['Ты напеваешь. «Красивая песня, — говорит она. — Чья?»','Над столом твой детский рисунок: озеро, дом, красная шапка. «А почему он серый?»','Фонарь возвращается на окно. На дверь ты вешаешь второй колокольчик.','Ты читаешь письмо наизусть. «Хорошая у кого-то мама», — говорит она.'],
  cred:[['Игра',"luongcongduy97, для Axmed's Winter Jam. Тема: «Хрупкий лёд»."],['Инструменты','WebGL2 и Web Audio прямо в браузере. Без движка, без библиотек, один HTML-файл.'],['Графика и звук','Всё рисует и играет код. Чужих картинок, записей и шрифтов нет, мелодия своя.'],['ИИ','Код, тексты, графика и звук сделаны с помощью генеративного ИИ. Замысел, правила и решения — автора.']],
  nogl:'Для игры нужен WebGL2. Открой её в свежем Chrome, Firefox, Edge или Safari с включённым аппаратным ускорением.'},
-en:{sub:"New Year's Eve. Across the lake, one window is still lit. The ice is thin and the burden is heavy.",start:'Step onto the ice',cont:'Continue',credits:'Credits',walk:'Walk on',again:'Walk again',back:'Back',
+en:{title:'BURDEN',wet:'oenmravltu',sub:"New Year’s Eve. Across the lake, one window is still lit. The ice is thin and the burden is heavy.",start:'Step onto the ice',cont:'Continue',credits:'Credits',walk:'Walk on',again:'Walk again',back:'Back',
  crossing:'Crossing',items:['Song','Colours','Lantern','Letter'],reset:'Restart the crossing (R)',snd:'Sound (M)',lang:'Переключить на русский',lampsA:(a,b)=>`Waymarks lit: ${a} of ${b}`,
- names:['The Shore','First Waymark','The Short Way','Open Water','Fishing Holes','The Island',"Where It's Thin",'Lights Across the Water',"One's Own"],
- letter:['Hello, my dear one. The snow is up to our windows.',"They have set waymarks across the lake. Go from light to light and don't hurry: ice loves the patient.","We got the string lights out. Half of them are dead, and still it's beautiful.","I keep humming our song and losing the second verse. You remember it, don't you?",'I knitted a scarf to match your red hat. It hangs in the hall, waiting.','Every evening your father puts a lantern in the window. Just to keep things in order, he says.','No presents. Come empty-handed if you must, only come.',"I'm laying the table for three. I'll leave the light on. Mama."],
+ names:['The Shore','First Waymark','The Short Way','Open Water','Fishing Holes','The Island',"Where It’s Thin",'Lights Across the Water',"One’s Own"],
+ letter:['Hello, my dear one. The snow is up to our windows.',"They have set waymarks across the lake. Go from light to light and don’t hurry: ice loves the patient.","We got the string lights out. Half of them are dead, and still it’s beautiful.","I keep humming our song and losing the second verse. You remember it, don’t you?",'I knitted a scarf to match your red hat. It hangs in the hall, waiting.','Every evening your father puts a lantern in the window. Just to keep things in order, he says.','No presents. Come empty-handed if you must, only come.',"I’m laying the table for three. I’ll leave the light on. Mama."],
  drop:['You stop humming. From here on, only wind.','Red holds on the longest.','The light takes a long time to sink. Then it is dark.','The ink runs before you can finish reading.'],
- arm:["Let go of the song? Press again. You can't get it back.","Let go of your colours? Press again. You can't get them back.","Let go of the lantern? Press again. You can't get it back.","Let go of the letter? Press again. You can't get it back."],
- h0:'Arrows, WASD, or click a neighbouring floe.',h1:'Every step leaves cracks. A trembling floe will not hold you.',h2:'Light the waymark to open the way ashore.',h3:"Keys 1–4: let go of an item. You'll be lighter, but you can't get it back.",
+ arm:["Let go of the song? Press again. You can’t get it back.","Let go of your colours? Press again. You can’t get them back.","Let go of the lantern? Press again. You can’t get it back.","Let go of the letter? Press again. You can’t get it back."],
+ h0:'Arrows, WASD, or click a neighbouring floe.',h1:'Every step leaves cracks. A trembling floe will not hold you.',h2:'Light the waymark to open the way ashore.',h3:"Keys 1–4: let go of an item. You’ll be lighter, but you can’t get it back.",
  h4:'The island holds any weight, and you can come back to it as often as you like.',
- dark:'Light every waymark first.',stuck:"The ice won't hold from here. Let go of something, or restart (R).",stuck0:'There is no way on. Restart (R).',broke:'The ice gave way.',
+ dark:'Light every waymark first.',stuck:"The ice won’t hold from here. Let go of something, or restart (R).",stuck0:'There is no way on. Restart (R).',broke:'The ice gave way.',
  thread:'A red thread on the waymark, tied in a bow.',stranger:'Someone shines a light in your face and waves an arm. You back away.',mitten:'A red mitten in the open water. The left one.',
  gift:{3:'A plank lies across the water to the shore. There is no snow on it.',4:'A mug of tea on a crate, still steaming. Three sugars, the way you like it.',6:'Felt boots stand in the snow, still warm inside. You take off your wet slippers.'},
- isle:['A little blue fence, a bench. One seat has been cleared of snow.','You set the lantern on its post straight. Just to keep things in order.','You sit at the very edge, to leave room for two.'],
+ isle:['A little blue fence, a bench. One seat has been cleared of snow.','You straighten the lantern on its post. Just to keep things in order.','You sit at the very edge, to leave room for two.'],
  cue:['The wind drags out two syllables. Always the same two.','','Without your own light, you see the other one better.','Where the letter was, your fingers find a label sewn into the lining: “1 Lake Street. Please bring home.”'],prov:'One’s own burden weighs nothing.',
- sit:'Twenty steps to the house. You sit down to rest.',tele:'MAMA ARRIVING THIRTY FIRST LAST BUS STOP MEET ME WITH LANTERN',
+ sit:'Twenty steps to the house. You sit down to rest.',tele:'MAMA AM ARRIVING THIRTY FIRST BY LAST BUS STOP MEET ME WITH LANTERN',
  shy:'She shrinks back, closer to the water.',h9:'Keys 1–4: give an item.',mama:'Mama',no:'No.',
  give:['Give her the song? Press again. You will still have it too.','Give her your colours? Press again. You will still have them too.','Give her the lantern? Press again. You will still have it too.','Give her the letter? Press again. You will still have it too.'],
  act:['You hum the first verse.','You throw her one end of the scarf.','You set the lantern on the ice so she can see your face.','“No presents,” you say. “Come empty-handed if you must, only come.”'],
@@ -189,7 +190,7 @@ en:{sub:"New Year's Eve. Across the lake, one window is still lit. The ice is th
  not:['She listens with her head tilted, as one listens to an unfamiliar bird.','Her fingers count the stitches by themselves.','She squints. She no longer shrinks back.','“Did your mama write you that?”'],
  end:[['Travelling Light','The walk was easy. On the doorstep she politely lets go of your hand. “Thank you for walking me home. My mama must be worried.”','You open the door. The light is on. The table is laid for three.'],['As Much As You Could','Three plates on the table. One will stay clean till morning.','She strokes the scarf. “It’s warm. Who knitted it?” “You did.”'],['Carried Home','Everything goes back to its place; each thing has left a clean shape in the dust on the shelf. You hum, and stumble at the second verse on purpose.','She picks it up.','Then she takes off the red hat and puts it on you. “There,” she says. “You’re home.”']],
  lost:['You hum. “Pretty song,” she says. “Whose is it?”','Your childhood painting hangs over the table: a lake, a house, a red hat. “Why is it all grey?”','The lantern goes back in the window. You hang a second bell on the door.','You recite the letter by heart. “Somebody has a good mother,” she says.'],
- cred:[['Game',"luongcongduy97, for Axmed's Winter Jam. Theme: Thin Ice (Хрупкий лёд)."],['Tools','WebGL2 and Web Audio, straight in the browser. No engine, no libraries, one HTML file.'],['Graphics and sound','Everything is drawn and played by code. No third-party images, recordings or fonts; the melody is original.'],['AI',"The code, writing, graphics and sound were made with the help of generative AI. Concept, rules and decisions are the author's."]],
+ cred:[['Game',"luongcongduy97, for Axmed’s Winter Jam. Theme: Thin Ice (Хрупкий лёд)."],['Tools','WebGL2 and Web Audio, straight in the browser. No engine, no libraries, one HTML file.'],['Graphics and sound','Everything is drawn and played by code. No third-party images, recordings or fonts; the melody is original.'],['AI',"The code, writing, graphics and sound were made with the help of generative AI. Concept, rules and decisions are the author’s."]],
  nogl:'This game needs WebGL2. Please open it in a recent Chrome, Firefox, Edge or Safari with hardware acceleration on.'}};
 
 /* ============================== LEVELS AND SOLVER ==============================
@@ -864,12 +865,12 @@ function hud(){
  if(!G.L)return;$('lvname').textContent=T('names')[G.lv];const n=F?0:G.L.lamps.length,m=G.lit.length,w=$('lamps');if(w.childElementCount!==n)w.replaceChildren(...Array.from({length:n},()=>document.createElement('i')));[...w.children].forEach((e,i)=>e.classList.toggle('on',i<m));if(n)w.setAttribute('aria-label',T('lampsA')(m,n));}
 function card(){const k=G.lv;$('clet').classList.toggle('tele',!!G.fin);$('cno').hidden=!!G.fin;$('cnext').textContent=T(G.fin?'start':'walk');
  if(G.fin){$('cname').textContent=T('names')[k];$('clet').classList.remove('wet');$('clet').firstChild.textContent=T('tele');$('clet').setAttribute('aria-hidden',false);return;}
- $('cno').textContent=`${T('crossing')} ${k+1}`;$('cname').textContent=T('names')[k];const wet=!G.bag[3],s=T('letter')[k];$('clet').classList.toggle('wet',wet);$('clet').firstChild.textContent=wet?s.replace(/[^\s.,:!?]/g,(c,i)=>'омнишвлтре'[(i*7+c.charCodeAt(0))%10]):s;$('clet').setAttribute('aria-hidden',wet);}
+ $('cno').textContent=`${T('crossing')} ${k+1}`;$('cname').textContent=T('names')[k];const wet=!G.bag[3],s=T('letter')[k];$('clet').classList.toggle('wet',wet);$('clet').firstChild.textContent=wet?s.replace(/[^\s.,:!?]/g,(c,i)=>T('wet')[(i*7+c.charCodeAt(0))%10]):s;$('clet').setAttribute('aria-hidden',wet);}
 /* which ending, and the lines it is told in */
 function endLines(){const had=G.fin.had,n=had.reduce((a,b)=>a+b,0),i=n===4?2:n?1:0,[name,...ps]=T('end')[i];if(i===1)ps.splice(1,0,...T('lost').filter((_,k)=>!had[k]));return{n,i,name,ps};}
 function endText(){const{name,ps,i}=endLines();$('ename').textContent=name;$('etext').replaceChildren(...ps.map((s,j)=>{const p=document.createElement('p');p.textContent=s;p.className=(i===1&&j&&j<ps.length-1?'lost':'')+(j<G.told?'':' wait');return p;}));$('end').lastElementChild.classList.toggle('wait',G.told<=ps.length);}
 function tell(){G.told++;[...$('etext').children].forEach((p,j)=>p.classList.toggle('wait',j>=G.told));$('end').lastElementChild.classList.toggle('wait',G.told<=$('etext').childElementCount);}
-function texts(){document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T(e.dataset.t));$('ctext').replaceChildren(...T('cred').map(([a,b])=>{const p=document.createElement('p'),q=document.createElement('b');q.textContent=a+'. ';p.append(q,b);return p;}));
+function texts(){document.documentElement.lang=lang;document.title=T('title');document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T(e.dataset.t));$('ctext').replaceChildren(...T('cred').map(([a,b])=>{const p=document.createElement('p'),q=document.createElement('b');q.textContent=a+'. ';p.append(q,b);return p;}));
  $('blang').textContent=lang==='ru'?'EN':'RU';$('blang').setAttribute('aria-label',T('lang'));$('blang').title=T('lang');$('breset').innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.300-5.200M7.500 3v4.200h4.200"/></svg>';$('breset').title=T('reset');$('breset').setAttribute('aria-label',T('reset'));sndUI();hud();contUI();proverb();if(G.L)card();if(G.st==='end')endText();if(sayK&&!$('say').classList.contains('off'))$('say').textContent=sayK==='drop'?T('drop')[G.lastDrop]:sayK==='arm'?T('arm')[max(0,G.arm)]:Tx(sayK);}
 function sndUI(){const b=$('bsnd');b.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z" fill="currentColor"/>${Snd.on?'<path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/>':'<path d="M16 9.500l5 5M21 9.500l-5 5"/>'}</svg>`;b.title=T('snd');b.setAttribute('aria-label',T('snd'));b.setAttribute('aria-pressed',Snd.on);}
 function setLang(){lang=lang==='ru'?'en':'ru';try{localStorage.setItem('nosha_lang',lang);}catch(e){}texts();}
@@ -1163,7 +1164,7 @@ addEventListener('keydown',ev=>{
  if(DIRS[c]){const L=G.L,[dx,dy]=DIRS[c],b=G.mv&&G.mv.to!==undefined?G.mv.to:G.p,x=b%L.w+dx,y=(b/L.w|0)+dy;if(ev.repeat&&G.mv)return;if(x>=0&&y>=0&&x<L.w&&y<L.h)go(y*L.w+x);return;}
  if(c==='KeyR')restart();const n=/^(Digit|Numpad)([1-4])$/.exec(c);if(n)press(+n[2]-1);
  if(c==='Escape'&&G.arm>=0){G.arm=-1;hud();say(null);}});
-$('start').onclick=startGame;$('cont').onclick=resume;$('cnext').onclick=walkOn;$('again').onclick=again;$('blang').onclick=()=>{setLang();Snd.ui();};$('bsnd').onclick=()=>{Snd.toggle();sndUI();};$('breset').onclick=()=>{restart();$('breset').blur();};
+$('start').onclick=startGame;$('cont').onclick=resume;$('cnext').onclick=walkOn;$('again').onclick=again;$('blang').onclick=ev=>{setLang();Snd.ui();if(ev.detail)$('blang').blur();};$('bsnd').onclick=()=>{Snd.toggle();sndUI();};$('breset').onclick=()=>{restart();$('breset').blur();};
 let credBack=null;for(const b of['bcred','ecred'])$(b).onclick=()=>{credBack=$(b);show('cred',1);Snd.ui();$('cback').focus();};$('cback').onclick=()=>{show('cred',0);Snd.ui();credBack&&credBack.focus();};
 
 /* ============================== LOOP ============================== */
