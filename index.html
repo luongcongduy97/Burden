@@ -451,7 +451,9 @@ const M={
 /* ============================== GL ============================== */
 const $=id=>document.getElementById(id),cv=$('c');
 const gl=cv.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'high-performance',preserveDrawingBuffer:false});
-if(!gl){const l=/^ru|^uk|^be|^kk/i.test(navigator.language)?['ru','en']:['en','ru'];$('nogl').hidden=false;$('nogl').textContent=l.map(k=>TX[k].nogl).join(' ');$('black').remove();throw new Error('WebGL2 unavailable');}
+/* the browser's own language decides until the player presses the button */
+const LANG0=/^ru|^uk|^be|^kk/i.test(navigator.language)?'ru':'en';
+if(!gl){const l=LANG0==='ru'?['ru','en']:['en','ru'];$('nogl').hidden=false;$('nogl').textContent=l.map(k=>TX[k].nogl).join(' ');$('black').remove();throw new Error('WebGL2 unavailable');}
 cv.addEventListener('webglcontextlost',e=>e.preventDefault());cv.addEventListener('webglcontextrestored',()=>location.reload());
 const HDR=!!(gl.getExtension('EXT_color_buffer_float')||gl.getExtension('EXT_color_buffer_half_float'));gl.getExtension('OES_texture_float_linear');
 const CF=HDR?gl.RGBA16F:gl.RGBA8,CT=HDR?gl.HALF_FLOAT:gl.UNSIGNED_BYTE;
@@ -741,7 +743,7 @@ const Snd=(()=>{
 document.addEventListener('visibilitychange',()=>Snd.vis(document.hidden));
 
 /* ============================== GAME ============================== */
-let lang='ru';try{if(localStorage.getItem('nosha_lang')==='en')lang='en';}catch(e){}
+let lang=LANG0;try{const l=localStorage.getItem('nosha_lang');if(l==='ru'||l==='en')lang=l;}catch(e){}
 const T=k=>TX[lang][k],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const G={st:'title',lv:0,L:null,cell:[],lit:[],p:0,bag:[1,1,1,1],bag0:[1,1,1,1],pos:[0,0,0],yaw:PI/2,yawT:PI/2,mv:null,next:-1,arm:-1,armT:0,t:0,walk:0,lean:0,sink:[],moved:0,hover:-1,shake:0,door:0,stT:0,wscale:1.12,fin:null,sit:0,sitT:0,crouch:0,steps:0,dropAt:-9,cued:[0,0,0,0],isle:0,hold:0,fl:0,flT:0,boots:0,ajar:0,ajarT:0,callT:6};
 const FXV={sat:1,aur:1,dark:0,lamp:1,drown:0,satT:1,darkT:0};

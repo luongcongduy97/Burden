@@ -22,7 +22,7 @@
 
 - Đi: phím mũi tên, WASD, hoặc bấm vào ô kề.
 - Bỏ kỷ vật: phím 1 đến 4 hoặc bấm biểu tượng, **bấm lần hai để xác nhận** (tránh lỡ tay).
-- Enter hoặc phím cách: đi tiếp. R: chơi lại màn. Esc: thôi không bỏ. M: tắt tiếng. Nút RU/EN: đổi ngôn ngữ.
+- Enter hoặc phím cách: đi tiếp. R: chơi lại màn. Esc: thôi không bỏ. M: tắt tiếng. Nút RU/EN: đổi ngôn ngữ. Lần đầu mở, game theo ngôn ngữ trình duyệt (Nga, Ukraina, Belarus, Kazakh thì tiếng Nga, còn lại tiếng Anh); sau khi bấm nút thì nhớ lựa chọn đó.
 
 ## 8 màn
 
