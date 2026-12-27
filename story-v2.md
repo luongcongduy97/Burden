@@ -76,7 +76,7 @@ Khi người chơi rơi xuống nước ở màn 4 đến 7: ngay trước lúc 
 
 ## Kịch bản từng màn
 
-Chữ mới ghi dạng RU / EN. Đoạn thư từng màn giữ nguyên như `story.md`.
+Chữ mới ghi dạng RU / EN. Đoạn thư từng màn giữ nguyên như phần Cốt truyện trong `design.md`.
 
 ### 1. Берег / The Shore
 
@@ -296,5 +296,5 @@ Màn hình đầu đổi một chi tiết: quanh chữ НОША hiện thêm hai
 | Vật để lại ở bờ | `found`, danh sách `GIFT` |
 | Bến xe, dấu chân, ván, thùng trà, góc hàng rào | `makeScene` |
 | Màn 9 và kết thúc | `give`, `lift`, `landLast`, `ending` |
-| Giọng ngân nga của hai người, tiếng gọi, điện báo | `FORGE` (`hum`, `call`, `morse`), chi tiết trong `music.md` |
+| Giọng ngân nga của hai người, tiếng gọi, điện báo | `FORGE` (`hum`, `call`, `morse`), chi tiết trong phần Nhạc và âm thanh của `design.md` |
 | Tục ngữ trên màn hình đầu | `proverb`, lưu ở `nosha_done` |
